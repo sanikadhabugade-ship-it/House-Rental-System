@@ -1,0 +1,138 @@
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: linear-gradient(to right, #004aad, #00c6a7);
+  color: white;
+  height: 50px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  gap:30px;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  transition: transform 0.3s;
+}
+
+.logo:hover {
+  transform: scale(1.05);
+}
+
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: color 0.3s, transform 0.3s;
+}
+
+nav a:hover {
+  text-decoration: underline;
+  color: #ffd700;
+  transform: scale(1.05);
+}
+
+/* Dropdown */
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropbtn {
+  background: none;
+  border: none;
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  padding: 0;
+  font-size: 16px;
+  transition: transform 0.3s;
+}
+
+.dropbtn:hover {
+  color: #ffd700;
+  transform: scale(1.05);
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: white;
+  min-width: 160px;
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.2);
+  z-index: 1;
+  border-radius: 10px;
+  overflow: hidden;
+  top: 30px;
+}
+
+.dropdown-content a {
+  color: #004aad;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  font-weight: 500;
+  transition: background-color 0.3s, padding-left 0.2s;
+}
+
+.dropdown-content a:hover {
+  background-color: #f1f1f1;
+  padding-left: 20px;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/* Search and Auth Buttons */
+.search-login {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.search-login input {
+  padding: 6px 12px;
+  border-radius: 20px;
+  border: none;
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.3s;
+}
+
+.search-login input:focus {
+  outline: none;
+  box-shadow: 0 0 8px rgba(0, 198, 167, 0.6);
+}
+
+.login-btn,
+.signup-btn {
+  border: none;
+  padding: 8px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.login-btn {
+  background: #002b5c;
+  color: white;
+}
+
+.signup-btn {
+  background: white;
+  color: #002b5c;
+}
+
+.login-btn:hover,
+.signup-btn:hover {
+  transform: scale(1.05);
+}
